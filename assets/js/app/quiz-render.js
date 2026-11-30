@@ -70,7 +70,7 @@ export function hienThiCauHoi(title) {
             input.name = `question_${originalQIndex}`;
             input.id = optionId;
             input.value = opt.originalIndex;
-            input.className = 'radio-custom hidden';
+            input.className = 'radio-custom sr-only';
             input.setAttribute('aria-label', `Câu ${displayIndex + 1}, đáp án ${letter}`);
             const label = document.createElement('label');
             label.htmlFor = optionId;

@@ -1,4 +1,13 @@
+html { scroll-padding-bottom: 5.5rem; }
 body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
 
 .ring-highlight {
     outline: 4px solid #60a5fa !important;

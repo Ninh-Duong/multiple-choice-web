@@ -3,7 +3,7 @@ import { hashPassword } from '../core/crypto.js';
 import { docDanhSachTaiKhoan, layUsersDangNhap } from '../services/user-service.js';
 import { currentUser, isLoggedIn, loginUser, logoutUser } from '../services/session-service.js';
 import { appState } from './app-state.js';
-import { khoiTaoDanhSachDe } from './quiz-loader.js';
+import { khoiTaoDanhSachDe } from './quiz-loader.js?v=2';
 
 /** Update fallback account hint visibility. */
 export async function capNhatHienThiTaiKhoanTest() {

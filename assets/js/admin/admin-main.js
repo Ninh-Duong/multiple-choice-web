@@ -1,5 +1,5 @@
 import { byId } from '../ui/dom.js';
-import { togglePass } from '../ui/password-toggle.js';
+import { togglePass } from '../ui/password-toggle.js?v=2';
 import { kiemTraAuth, xacNhanLoginAdmin, dangXuatAdmin } from './admin-auth.js';
 import { testKetNoiGithub } from './github-config.js';
 import { commitUserText } from './github-commit.js';

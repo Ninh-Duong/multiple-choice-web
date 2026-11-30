@@ -44,3 +44,13 @@
     color: white;
     border-color: #6b46c1;
 }
+
+.exam-group > summary { list-style: none; }
+.exam-group > summary::-webkit-details-marker { display: none; }
+.exam-group-chevron { transition: transform 150ms ease; }
+.exam-group[open] > summary .exam-group-chevron { transform: rotate(90deg); }
+.exam-btn-active {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    border-color: #2563eb !important;
+}
