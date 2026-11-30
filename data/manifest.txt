@@ -61,3 +61,12 @@ on_thi_cong_chuc_chinh_quyen_dia_phuong_2025_de_05_encode.txt|Ôn thi Công ch�
 on_thi_cong_chuc_chinh_quyen_dia_phuong_2025_de_04_encode.txt|Ôn thi Công chức – Luật Tổ chức Chính quyền địa phương năm 2025 – Đề 04
 on_thi_cong_chuc_chinh_quyen_dia_phuong_2025_de_03_encode.txt|Ôn thi Công chức – Luật Tổ chức Chính quyền địa phương năm 2025 – Đề 03
 on_thi_cong_chuc_chinh_quyen_dia_phuong_2025_de_02_encode.txt|Ôn thi Công chức – Luật Tổ chức Chính quyền địa phương năm 2025 – Đề 02
+on_thi_cong_chuc_chinh_quyen_dia_phuong_2025_de_01_encode.txt|Ôn thi Công chức – Luật Tổ chức Chính quyền địa phương năm 2025 – Đề 01
+on_thi_cong_chuc_quoc_hoi_2025_de_02_encode.txt|Ôn thi Công chức – Luật Tổ chức Quốc hội năm 2025 – Đề 02
+on_thi_cong_chuc_quoc_hoi_2025_de_01_encode.txt|Ôn thi Công chức – Luật Tổ chức Quốc hội năm 2025 – Đề 01
+on_thi_cong_chuc_vbqppl_2025_de_02_encode.txt|Ôn thi Công chức – Luật Ban hành VBQPPL năm 2025 – Đề 02
+on_thi_cong_chuc_vbqppl_2025_de_01_encode.txt|Ôn thi Công chức – Luật Ban hành VBQPPL năm 2025 – Đề 01
+on_thi_cong_chuc_toa_an_2025_de_07_encode.txt|Ôn thi Công chức – Luật Tổ chức Toà án năm 2025 – Đề 07
+on_thi_cong_chuc_toa_an_2025_de_06_encode.txt|Ôn thi Công chức – Luật Tổ chức Toà án năm 2025 – Đề 06
+on_thi_cong_chuc_toa_an_2025_de_05_encode.txt|Ôn thi Công chức – Luật Tổ chức Toà án năm 2025 – Đề 05
+on_thi_cong_chuc_toa_an_2025_de_04_encode.txt|Ôn thi Công chức – Luật Tổ chức Toà án năm 2025 – Đề 04
