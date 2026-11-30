@@ -51,3 +51,4 @@ trac_nghiem_cong_chung_vien_2026_de_5_encode.txt|Trắc nghiệm Công chứng v
 trac_nghiem_cong_chung_vien_2026_de_4_encode.txt|Trắc nghiệm Công chứng viên 2026 – Đề 4
 trac_nghiem_cong_chung_vien_2026_de_3_encode.txt|Trắc nghiệm Công chứng viên 2026 – Đề 3
 trac_nghiem_cong_chung_vien_2026_de_2_encode.txt|Trắc nghiệm Công chứng viên 2026 – Đề 2
+trac_nghiem_cong_chung_vien_2026_de_1_encode.txt|Trắc nghiệm Công chứng viên 2026 – Đề 1
