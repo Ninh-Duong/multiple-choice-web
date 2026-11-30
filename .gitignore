@@ -20,6 +20,8 @@ Desktop.ini
 node_modules/
 .cache/
 .tmp/
+.agents/
+skills-lock.json
 
 # ===== Log =====
 *.log
