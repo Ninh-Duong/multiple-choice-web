@@ -75,7 +75,7 @@ export function hienThiCauHoi(title) {
             const label = document.createElement('label');
             label.htmlFor = optionId;
             label.className = 'block p-3 border rounded-lg cursor-pointer transition-colors text-gray-700 bg-white hover:bg-gray-100 flex items-center';
-            const cleanText = opt.text.replace(/^[A-D]\.\s*/, '');
+            const cleanText = opt.text.replace(/^[A-F]\.\s*/, '');
             label.innerHTML = `<span class="font-bold mr-2 text-blue-600">${letter}.</span> ${escapeHtml(cleanText)}`;
             label.id = `label_${originalQIndex}_${opt.originalIndex}`;
             label.tabIndex = 0;

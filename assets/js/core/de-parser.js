@@ -72,14 +72,14 @@ function parseQuestionBlock(block, questionId, blockNumber) {
             return;
         }
         if (noteIndex >= 0) return;
-        const optionMatch = line.match(/^([A-D])\.\s*(.*)$/i);
+        const optionMatch = line.match(/^([A-F])\.\s*(.*)$/i);
         if (optionMatch) optionMarkers.push({ index, label: optionMatch[1].toUpperCase(), firstText: optionMatch[2] });
     });
 
     const actualLabels = optionMarkers.map(marker => marker.label);
-    const expectedLabels = ['A', 'B', 'C', 'D'].slice(0, actualLabels.length);
+    const expectedLabels = ['A', 'B', 'C', 'D', 'E', 'F'].slice(0, actualLabels.length);
     if (actualLabels.length < 2 || actualLabels.join('') !== expectedLabels.join('')) {
-        errors.push(`${prefix}: cần 2 đến 4 đáp án theo thứ tự A, B, C, D (đang có: ${actualLabels.join(', ') || 'không có'}).`);
+        errors.push(`${prefix}: cần 2 đến 6 đáp án theo thứ tự A..F (đang có: ${actualLabels.join(', ') || 'không có'}).`);
         return { question: null, errors, warnings };
     }
     const lastOption = optionMarkers[optionMarkers.length - 1];
