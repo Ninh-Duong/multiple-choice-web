@@ -88,3 +88,12 @@ luat_hien_phap_2025_de_01_encode.txt|Luật Hiến pháp – Hiến pháp 2013 s
 luat_dat_dai_2024_de_04_encode.txt|Luật Đất đai – Luật Đất đai 2024 – Đề 04
 luat_dat_dai_2024_de_03_encode.txt|Luật Đất đai – Luật Đất đai 2024 – Đề 03
 luat_dat_dai_2024_de_02_encode.txt|Luật Đất đai – Luật Đất đai 2024 – Đề 02
+luat_dat_dai_2024_de_01_encode.txt|Luật Đất đai – Luật Đất đai 2024 – Đề 01
+dai_cuong_tu_tuong_hcm_de_04_encode.txt|Đại cương – Tư tưởng Hồ Chí Minh – Đề 04
+dai_cuong_tu_tuong_hcm_de_03_encode.txt|Đại cương – Tư tưởng Hồ Chí Minh – Đề 03
+dai_cuong_tu_tuong_hcm_de_02_encode.txt|Đại cương – Tư tưởng Hồ Chí Minh – Đề 02
+dai_cuong_tu_tuong_hcm_de_01_encode.txt|Đại cương – Tư tưởng Hồ Chí Minh – Đề 01
+luat_su_dao_duc_nghe_nghiep_phan_02_encode.txt|Luật Luật sư – Đạo đức hành nghề Luật sư – Phần 02
+luat_su_dao_duc_nghe_nghiep_phan_01_encode.txt|Luật Luật sư – Đạo đức hành nghề Luật sư – Phần 01
+ly_luan_nha_nuoc_phap_luat_de_02_encode.txt|Lý luận Nhà nước và Pháp luật – Đề 02
+ly_luan_nha_nuoc_phap_luat_de_01_encode.txt|Lý luận Nhà nước và Pháp luật – Đề 01
