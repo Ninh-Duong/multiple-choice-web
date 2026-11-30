@@ -41,3 +41,8 @@ trac_nghiem_cong_chung_vien_2026_de_13_encode.txt|Trắc nghiệm Công chứng 
 trac_nghiem_cong_chung_vien_2026_de_12_encode.txt|Trắc nghiệm Công chứng viên 2026 – Đề 12
 trac_nghiem_cong_chung_vien_2026_de_11_encode.txt|Trắc nghiệm Công chứng viên 2026 – Đề 11
 trac_nghiem_cong_chung_vien_2026_de_10_encode.txt|Trắc nghiệm Công chứng viên 2026 – Đề 10
+trac_nghiem_cong_chung_vien_2026_de_9_encode.txt|Trắc nghiệm Công chứng viên 2026 – Đề 9
+quy_tac_hanh_nghe_cong_chung_de_2_encode.txt|Quy tắc hành nghề công chứng – Đề 2
+quy_tac_hanh_nghe_cong_chung_de_1_encode.txt|Quy tắc hành nghề công chứng – Đề 1
+trac_nghiem_cong_chung_vien_2026_de_8_encode.txt|Trắc nghiệm Công chứng viên 2026 – Đề 8
+trac_nghiem_cong_chung_vien_2026_de_7_encode.txt|Trắc nghiệm Công chứng viên 2026 – Đề 7
