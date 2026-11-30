@@ -52,3 +52,12 @@ trac_nghiem_cong_chung_vien_2026_de_02_encode.txt|Trắc nghiệm Công chứng 
 trac_nghiem_cong_chung_vien_2026_de_01_encode.txt|Trắc nghiệm Công chứng viên – Bộ 2026 – Đề 01
 quy_tac_hanh_nghe_cong_chung_de_02_encode.txt|Quy tắc hành nghề công chứng – Đề 02
 quy_tac_hanh_nghe_cong_chung_de_01_encode.txt|Quy tắc hành nghề công chứng – Đề 01
+on_thi_cong_chuc_hien_phap_2025_de_05_encode.txt|Ôn thi Công chức – Hiến pháp 2013 sửa đổi, bổ sung 2025 – Đề 05
+on_thi_cong_chuc_hien_phap_2025_de_04_encode.txt|Ôn thi Công chức – Hiến pháp 2013 sửa đổi, bổ sung 2025 – Đề 04
+on_thi_cong_chuc_hien_phap_2025_de_03_encode.txt|Ôn thi Công chức – Hiến pháp 2013 sửa đổi, bổ sung 2025 – Đề 03
+on_thi_cong_chuc_hien_phap_2025_de_02_encode.txt|Ôn thi Công chức – Hiến pháp 2013 sửa đổi, bổ sung 2025 – Đề 02
+on_thi_cong_chuc_hien_phap_2025_de_01_encode.txt|Ôn thi Công chức – Hiến pháp 2013 sửa đổi, bổ sung 2025 – Đề 01
+on_thi_cong_chuc_chinh_quyen_dia_phuong_2025_de_05_encode.txt|Ôn thi Công chức – Luật Tổ chức Chính quyền địa phương năm 2025 – Đề 05
+on_thi_cong_chuc_chinh_quyen_dia_phuong_2025_de_04_encode.txt|Ôn thi Công chức – Luật Tổ chức Chính quyền địa phương năm 2025 – Đề 04
+on_thi_cong_chuc_chinh_quyen_dia_phuong_2025_de_03_encode.txt|Ôn thi Công chức – Luật Tổ chức Chính quyền địa phương năm 2025 – Đề 03
+on_thi_cong_chuc_chinh_quyen_dia_phuong_2025_de_02_encode.txt|Ôn thi Công chức – Luật Tổ chức Chính quyền địa phương năm 2025 – Đề 02
