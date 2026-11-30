@@ -33,10 +33,18 @@ assert.equal(emptyNote.questions[0].note, '');
 assert.equal(emptyNote.errors.length, 0);
 assert.equal(emptyNote.warnings.length, 1);
 
-const invalid = validateExamText(`Câu hỏi lỗi?
+const threeOptions = validateExamText(`Câu hỏi 3 đáp án?
 A. A (true)
 B. B
 C. C`);
+assert.equal(threeOptions.questions.length, 1);
+assert.equal(threeOptions.questions[0].options.length, 3);
+assert.equal(threeOptions.errors.length, 0);
+
+const invalid = validateExamText(`Câu hỏi lỗi?
+A. A (true)
+B. B
+D. D`);
 assert.equal(invalid.questions.length, 0);
 assert.equal(invalid.errors.length, 1);
 

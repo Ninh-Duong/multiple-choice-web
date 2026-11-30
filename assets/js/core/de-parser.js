@@ -76,14 +76,15 @@ function parseQuestionBlock(block, questionId, blockNumber) {
         if (optionMatch) optionMarkers.push({ index, label: optionMatch[1].toUpperCase(), firstText: optionMatch[2] });
     });
 
-    const expectedLabels = ['A', 'B', 'C', 'D'];
     const actualLabels = optionMarkers.map(marker => marker.label);
-    if (actualLabels.join('') !== expectedLabels.join('')) {
-        errors.push(`${prefix}: cần đúng 4 đáp án theo thứ tự A, B, C, D (đang có: ${actualLabels.join(', ') || 'không có'}).`);
+    const expectedLabels = ['A', 'B', 'C', 'D'].slice(0, actualLabels.length);
+    if (actualLabels.length < 2 || actualLabels.join('') !== expectedLabels.join('')) {
+        errors.push(`${prefix}: cần 2 đến 4 đáp án theo thứ tự A, B, C, D (đang có: ${actualLabels.join(', ') || 'không có'}).`);
         return { question: null, errors, warnings };
     }
-    if (noteIndex >= 0 && noteIndex <= optionMarkers[3].index) {
-        errors.push(`${prefix}: *note: phải được đặt sau đáp án D.`);
+    const lastOption = optionMarkers[optionMarkers.length - 1];
+    if (noteIndex >= 0 && noteIndex <= lastOption.index) {
+        errors.push(`${prefix}: *note: phải được đặt sau đáp án ${lastOption.label}.`);
         return { question: null, errors, warnings };
     }
 
