@@ -7,6 +7,7 @@ de_đề_thi_6.txt|Đề kiểm tra – Số 6
 de_7_encoded.txt|Đề kiểm tra – Số 7
 de_8.txt|Đề kiểm tra – Số 8
 de_9.txt|Đề kiểm tra – Số 9
+de_10_08_12_2026_encode.txt|Đề kiểm tra – 10 _ 08/12/2026
 de_trac_nghiem_lan_10_encode.txt|Đề trắc nghiệm – Lần 10
 de_trac_nghiem_lan_11_encode.txt|Đề trắc nghiệm – Lần 11
 de_trac_nghiem_lan_12_encode.txt|Đề trắc nghiệm – Lần 12
