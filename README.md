@@ -452,3 +452,7 @@ GitHub Pages có thể mất 1-2 phút để rebuild. Hãy chờ, sau đó hard 
 - Nên rotate PAT định kỳ.
 - Nên backup file đề plaintext ở nơi riêng tư nếu file trong repo đã encode.
 - Nếu nhiều người cùng quản trị user, nên thống nhất quy trình để tránh conflict khi commit qua GitHub API.
+
+## Giấy phép
+
+Mã nguồn dùng [MIT License](LICENSE). Giấy phép này không áp dụng cho đề thi và tài liệu trong thư mục `data/`; quyền của các nội dung đó thuộc về tác giả tương ứng.
